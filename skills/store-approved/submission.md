@@ -56,7 +56,8 @@ meanwhile. Write the owner a short script:
 6. Anything the reviewer cannot reproduce at a desk: movement, background use,
    hardware, another country.
 
-No real personal data on screen. On Google Play, some permission declarations
+No real personal data on screen. The owner types any demo account password
+straight into the store's console: never ask for it or write it down. On Google Play, some permission declarations
 ask for a video link of the feature: see `rules/google-play.md`.
 
 ## Before pressing submit
