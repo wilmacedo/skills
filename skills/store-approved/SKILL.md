@@ -1,9 +1,9 @@
 ---
-name: store-review
+name: store-approved
 description: Audits an iOS or Android app against the Apple App Store Review Guidelines and the Google Play Developer Program Policies before it goes to review, with four read-only reviewers in parallel, then prepares the review notes and the screen recording. Use before submitting an app or an update to the App Store or Google Play, or after a rejection or a policy email.
 ---
 
-# Store review
+# Store approved
 
 Find what a store reviewer would reject before the store does. The audit reads
 the code, the build, the paywall, the listing and the legal pages, and proves

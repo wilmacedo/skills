@@ -2,7 +2,7 @@
 
 Skills para agentes de código, usadas nos meus projetos.
 
-## store-review
+## store-approved
 
 Audita o seu app antes do envio para a **App Store** e o **Google Play**. Quatro
 revisores só de leitura procuram, em paralelo, o que faria a loja rejeitar o app.
@@ -15,10 +15,10 @@ Cada achado vem com prova e é conferido antes de chegar em você.
 - Um script que avisa quando a Apple muda as diretrizes.
 
 ```sh
-npx skills add wilmacedo/skills --skill store-review
+npx skills add wilmacedo/skills --skill store-approved
 ```
 
-Depois, no seu projeto: "Rode a skill store-review neste app".
+Depois, no seu projeto: "Rode a skill store-approved neste app".
 
 Ela não garante aprovação e não substitui um advogado.
 
